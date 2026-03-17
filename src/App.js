@@ -96,7 +96,16 @@ export default function App() {
         return (
           <div className="space-y-6 animate-fade-in">
             <h2 className="text-2xl font-bold text-slate-800 border-b pb-4">Primary Collateral: 1936 Kimberly Road</h2>
-            
+
+            <div className="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+              <img
+                src={process.env.PUBLIC_URL + '/images/property.jpg'}
+                alt="1936 Kimberly Road, Twin Falls, ID – Sherwin-Williams"
+                className="w-full object-cover max-h-80"
+                onError={(e) => { e.currentTarget.style.display = 'none'; }}
+              />
+            </div>
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
                 <div className="flex items-center mb-4">
